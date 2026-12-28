@@ -48,3 +48,15 @@
     - nix@yarncat.moe
   licenses:
     - MIT
+- repo: vaur
+  srcname: qrc-bin
+  binname: qrc-bin
+  visiblename: qrc-bin
+  version: 0.1.1
+  origversion: 0.1.1-1
+  status: outdated
+  summary: QR code generator for text terminals
+  maintainers:
+    - zer0def@aur
+  licenses:
+    - MIT
